@@ -1,6 +1,10 @@
 # Client-side
 - Front-end Framework: React 
   - Familiarity; time-constraints; prompt specification
+- UI Framework: Material UI
+  - Pros: Responsiveness system built-in; better Developer Experience due to familiarity; time constraints; 
+  - Cons: slower and larger page loads 
+  - Since the target audience are the employees internally and the scale of the project is small, the cons are negligible.
 - Language: TypeScript
   - Strongly-typed; more robust and scalable
 - Linter: ESLint   
